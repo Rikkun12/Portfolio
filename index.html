@@ -267,12 +267,12 @@
   }
   .project-card:hover { transform: translateY(-6px); box-shadow: 0 16px 40px rgba(108,63,197,0.18); }
   .project-img {
-    width: 100%; height: 200px; object-fit: cover;
+    width: 100%; height: 200px;
     background: linear-gradient(135deg, #c4b5fd, #818cf8);
-    display: flex; align-items: center; justify-content: center;
-    font-size: 3rem; position: relative;
+    position: relative;
+    overflow: hidden;
   }
-  .project-img img { width:100%; height:100%; object-fit:cover; }
+  .project-img img { width:100%; height:100%; object-fit:cover; position:absolute; top:0; left:0; }
   .proj-badge {
     position: absolute; top: 12px; right: 12px;
     padding: 4px 12px; border-radius: 99px; font-size: 0.75rem; font-weight: 700;
@@ -542,7 +542,8 @@
 
     <div class="project-card">
       <div class="project-img" style="background:linear-gradient(135deg,#f59e0b44,#f97316aa);">
-        🎮<span class="proj-badge badge-released">Released</span>
+        <img src="Assets/pbs.png" alt="Pokemon Battle Simulator">
+        <span class="proj-badge badge-released">Released</span>
       </div>
       <div class="project-body">
         <div class="project-header"><span class="project-title">Pokemon Battle Simulator</span><span class="project-year">2024</span></div>
@@ -550,14 +551,15 @@
         <div class="project-tags"><span class="tag">Python</span><span class="tag">Tkinter</span><span class="tag">2D</span><span class="tag">PyGame</span></div>
         <p class="project-platform">Platform: PC, Mac, Linux</p>
         <div class="project-links">
-          <a href="https://github.com/Rikkun12/Pokemon-Battle-Simulator" rel="noopener noreferrer" target="blank" class="proj-link-btn gh">⎔ GitHub</a>
+          <a href="https://github.com/Rikkun12/Pokemon-Battle-Simulator" target="blank" class="proj-link-btn gh">⎔ GitHub</a>
         </div>
       </div>
     </div>
 
     <div class="project-card">
       <div class="project-img" style="background:linear-gradient(135deg,#0f172a,#1e3a5f);">
-        🌑<span class="proj-badge badge-released">Released</span>
+        <img src="Assets/narc.jpg" alt="Narcissus">
+        <span class="proj-badge badge-released">Released</span>
       </div>
       <div class="project-body">
         <div class="project-header"><span class="project-title">Narcissus</span><span class="project-year">2025</span></div>
@@ -565,14 +567,15 @@
         <div class="project-tags"><span class="tag">Godot</span><span class="tag">GDScript</span><span class="tag">RPG</span><span class="tag">2D</span></div>
         <p class="project-platform">Platform: PC</p>
         <div class="project-links">
-          <a href="https://github.com/Rikkun12/GAME-NARCISSUS" target="blank" rel="noopener noreferrer" class="proj-link-btn gh">⎔ GitHub</a>
+          <a href="github.com/Rikkun12/GAME-NARCISSUS" target="blank" class="proj-link-btn gh">⎔ GitHub</a>
         </div>
       </div>
     </div>
 
     <div class="project-card">
       <div class="project-img" style="background:linear-gradient(135deg,#0a0a0a,#1a1a2e);">
-        🌃<span class="proj-badge badge-released">Released</span>
+        <img src="Assets/chess.jpg" alt="Chess">
+        <span class="proj-badge badge-released">Released</span>
       </div>
       <div class="project-body">
         <div class="project-header"><span class="project-title">Chess</span><span class="project-year">2026</span></div>
@@ -580,7 +583,7 @@
         <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Web</span></div>
         <p class="project-platform">Platform: Web Browser</p>
         <div class="project-links">
-          <a href="https://github.com/Rikkun12/Chess" target="blank" rel="noopener noreferrer" class="proj-link-btn gh">⎔ GitHub</a>
+          <a href="github.com/Rikkun12/Chess" target="blank" class="proj-link-btn gh">⎔ GitHub</a>
         </div>
       </div>
     </div>
@@ -681,7 +684,7 @@
   </div>
 </section>
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
   // ========== DARK MODE TOGGLE ==========
   const toggle = document.getElementById('themeToggle');
   const html = document.documentElement;
